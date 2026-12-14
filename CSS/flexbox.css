@@ -188,9 +188,63 @@ h1{
 
 /* ################ ALIGN-SELF - indiv item align  ################## */
 
-#container{
+/* #container{
     height: 600px;
     width: 80%;
+    background-color: azure;
+    margin: 10px auto;
+    border: 2px solid black;
+    display: flex; 
+    flex-direction: row;
+    justify-content: flex-start; */
+    /* flex-wrap: wrap;  */
+    /* align-content: flex-start; */
+
+/* } */
+
+/* #org{ */
+    /* align-self: flex-start; */
+    /* align-self: flex-end; */
+    /* align-self: center; */
+    /* align-self: baseline; */
+
+/* } */
+
+/* h1{
+    text-align :center;
+}
+
+#container div{
+    height: 100px;
+    width: 300px;
+    color: white;
+    text-align: center;
+    font-size: 1.5em;
+}  */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ################ FLEX -SIZING  - Grow / Shrink flex items  ################## */
+
+#container{
+    height: 600px;
+    width: 60%;
     background-color: azure;
     margin: 10px auto;
     border: 2px solid black;
@@ -203,10 +257,21 @@ h1{
 }
 
 #org{
-    /* align-self: flex-start; */
-    /* align-self: flex-end; */
-    /* align-self: center; */
-    align-self: baseline;
+    align-self: flex-start;
+    /* flex-basis: 50px; */
+    /* flex-grow: 1; */
+
+    flex: 2 2 100px;
+
+}
+
+#blue{
+    /* flex-basis: 400px; */
+    /* flex-grow: 3; */
+    /* max-width: 400px; */
+    /* min-width: 400px; */
+
+    flex-grow: 2;
 }
 
 h1{
@@ -215,9 +280,8 @@ h1{
 
 #container div{
     height: 100px;
-    width: 300px;
+    width: 50px;
     color: white;
     text-align: center;
     font-size: 1.5em;
 } 
-
